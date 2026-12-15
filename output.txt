@@ -1,0 +1,7 @@
+Sequence: Sample_DNA_Sequence
+Length: 1541
+GC Content: 54.45%
+A: 389
+T: 313
+G: 487
+C: 352
